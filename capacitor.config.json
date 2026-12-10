@@ -1,0 +1,8 @@
+{
+  "appId": "com.privatevault.app",
+  "appName": "Private Vault",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

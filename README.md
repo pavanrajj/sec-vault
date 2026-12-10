@@ -1,11 +1,15 @@
-<div align="center">
+# Private Vault
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Dual-environment AES-256-GCM encrypted photo vault with isolated Normal and Hidden vaults, predefined 3×3 sequence authentication, persistent exponential rate limiting, and local IndexedDB storage.
 
-  <h1>Built with AI Studio</h2>
+## Download Android APK (from GitHub)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Sync or push these changes to your GitHub repository.
+2. Open the **Actions** tab on GitHub and wait for **Build Android APK** to finish (or click **Run workflow**).
+3. Download **`PrivateVault.apk`** directly from **Releases** on the right side of the repository page (or from the workflow's **Artifacts** section).
+4. Transfer or open `PrivateVault.apk` on your Android phone and tap **Install**.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Demo Credentials
 
-</div>
+- **Normal Vault PIN**: `2580` (via **Open Demo Vault** on the welcome screen)
+- **Hidden Vault Trigger**: Select 1+ photos → **Sequence** → nodes `1 → 2 → 5 → 9` → Hidden PIN `7391`
